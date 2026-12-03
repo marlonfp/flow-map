@@ -1,2 +1,1 @@
-paypal: marlonfp
-github: marlonfp
+custom: ["https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=marlonfantinel@gmail.com&currency_code=USD"]

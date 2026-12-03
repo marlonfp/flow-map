@@ -333,7 +333,7 @@ Licença MIT - veja arquivo LICENSE para detalhes.
 
 Se este projeto te ajuda, considere apoiar seu desenvolvimento:
 
-[![PayPal](https://img.shields.io/badge/PayPal-Doar-blue.svg)](https://paypal.me/marlonfp)
+[![PayPal](https://img.shields.io/badge/PayPal-Doar-blue.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=marlonfantinel@gmail.com&currency_code=USD)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Doar-orange.svg)](https://ko-fi.com/marlonfp)
 
 ## 🙏 Agradecimentos

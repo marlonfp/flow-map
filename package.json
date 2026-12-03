@@ -40,7 +40,11 @@
   "license": "MIT",
   "funding": {
     "type": "individual",
-    "url": "https://paypal.me/marlonfp"
+    "url": "https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=marlonfantinel@gmail.com&currency_code=USD"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marlonfp/flow-map.git"
   },
   "peerDependencies": {
     "react": ">=18.0.0",

@@ -2,7 +2,7 @@
 
 [🇺🇸 English](./README.md) | [🇧🇷 Português](./README.pt-BR.md)
 
-![React Supply Chain Map Preview](docs/preview.png)
+![React Supply Chain Map Preview](https://raw.githubusercontent.com/marlonfp/flow-map/main/Docs/preview.png)
 
 A high-performance React + TypeScript component for visualizing supply chain networks on interactive maps. Built with Leaflet, featuring canvas-based rendering, heatmap visualization, viewport culling, and automatic coordinate normalization.
 

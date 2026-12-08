@@ -38,6 +38,10 @@
   ],
   "author": "Marlon Fantinel Pedroso",
   "license": "MIT",
+  "homepage": "https://github.com/marlonfp/flow-map#readme",
+  "bugs": {
+    "url": "https://github.com/marlonfp/flow-map/issues"
+  },
   "funding": {
     "type": "individual",
     "url": "https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=marlonfantinel@gmail.com&currency_code=USD"

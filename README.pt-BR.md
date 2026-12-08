@@ -1,5 +1,10 @@
 # React Supply Chain Map
 
+[![npm version](https://img.shields.io/npm/v/react-supply-chain-map.svg)](https://www.npmjs.com/package/react-supply-chain-map)
+[![npm downloads](https://img.shields.io/npm/dm/react-supply-chain-map.svg)](https://www.npmjs.com/package/react-supply-chain-map)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org/)
+
 [🇺🇸 English](./README.md) | [🇧🇷 Português](./README.pt-BR.md)
 
 ![React Supply Chain Map Preview](https://raw.githubusercontent.com/marlonfp/flow-map/main/Docs/preview.png)
